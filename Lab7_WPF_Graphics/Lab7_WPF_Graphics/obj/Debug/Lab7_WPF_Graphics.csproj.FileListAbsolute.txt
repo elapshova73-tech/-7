@@ -1,0 +1,14 @@
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\bin\Debug\Lab7_WPF_Graphics.exe.config
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\bin\Debug\Lab7_WPF_Graphics.exe
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\bin\Debug\Lab7_WPF_Graphics.pdb
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics.csprojAssemblyReference.cache
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\MainWindow.baml
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\MainWindow.g.cs
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\App.g.cs
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics_MarkupCompile.cache
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics.g.resources
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics.Properties.Resources.resources
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics.csproj.GenerateResource.cache
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics.csproj.CoreCompileInputs.cache
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics.exe
+C:\Разработка приложений\Lab7_WPF_Graphics\Lab7_WPF_Graphics\obj\Debug\Lab7_WPF_Graphics.pdb
